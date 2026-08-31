@@ -4,8 +4,8 @@ Aplicación de escritorio de casino (ruleta, blackjack, slots) con Tkinter. Incl
 
 ## Estructura
 
-- `procedural/casino1_2pros.py` — toda la lógica dentro de una sola clase `Casino`, sin herencia entre juegos.
-- `poo/casino1_2oo.py` — refactor con clase base `Juego` y subclases `Ruleta`, `Blackjack`, `Slots`, cada una con su propio método `jugar()`.
+- `proce/casino1_2pros.py` — toda la lógica dentro de una sola clase `Casino`, sin herencia entre juegos.
+- `OO/casino1_2oo.py` — refactor con clase base `Juego` y subclases `Ruleta`, `Blackjack`, `Slots`, cada una con su propio método `jugar()`.
 
 ## Juegos
 
