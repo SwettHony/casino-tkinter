@@ -17,6 +17,6 @@ Python 3 con Tkinter (incluido de fábrica en Windows; en Linux puede requerir `
 
 ## Ejecución
 
-\`\`\`bash
+```bash
 python casino1_2oo.py
-\`\`\`
+```
